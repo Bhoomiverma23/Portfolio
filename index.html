@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhoomi Verma | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #000;
+      color: white;
+      line-height: 1.6;
+    }
+
+    nav {
+      background: #000;
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: white;
+      margin-left: 20px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-right: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav ul li a:hover,
+    .active {
+      color: rgb(255, 230, 0);
+    }
+
+    .home {
+      margin-left: 12px;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column-reverse;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .hero img {
+      width: 300px;
+      max-width: 90%;
+      border-radius: 50%;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 32px;
+      color: rgb(255, 230, 0);
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .btns a,
+    .about-info a {
+      display: inline-block;
+      padding: 12px 20px;
+      background: rgb(255, 230, 0);
+      color: black;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 10px;
+      margin: 10px 5px;
+      transition: background 0.3s ease;
+    }
+
+    .btns a:hover,
+    .about-info a:hover {
+      background: #e6cc00;
+    }
+
+    section {
+      padding: 60px 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 24px;
+      margin-bottom: 30px;
+      margin-top: 20px;
+    }
+
+    .about-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+    }
+
+    .about-container img {
+      width: 300px;
+      max-width: 90%;
+      border-radius: 50%;
+    }
+
+    .about-info {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .skills-section {
+      padding: 50px 20px;
+      background: black;
+      text-align: center;
+    }
+
+    .skills-section h2 {
+      color: rgb(255, 255, 255);
+      margin-top: 25px;
+    }
+
+    .skills-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .skill-card {
+      background: rgb(255, 230, 0);
+      width: 260px;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .skill-card img {
+      width: 60px;
+      height: 60px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+
+    .skill-card h3 {
+      color: #000000;
+      margin-bottom: 10px;
+      font-size: 1.5rem;
+    }
+
+    .skill-card ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .skill-card li {
+      font-size: 1rem;
+      color: #444;
+      padding: 6px 0;
+    }
+
+    #contact p {
+      font-size: 18px;
+      text-align: left;
+      margin: 5px 0;
+    }
+
+    #contact input,
+    #contact textarea,
+    #contact button {
+      width: 100%;
+      padding: 5px;
+      margin-bottom: 19px;
+      border-radius: 10px;
+      border: none;
+      font-size: 16px;
+    }
+
+    #contact button {
+      background-color: rgb(255, 230, 0);
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    #contact button:hover {
+      background-color: #e6cc00;
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        flex-direction: row;
+        text-align: left;
+        gap: 40px;
+      }
+
+      .about-container {
+        flex-direction: row;
+        text-align: left;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .hero p {
+        font-size: 20px;
+      }
+
+      .section-title {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">BHOOMI VERMA</div>
+    <ul>
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <div class="home">
+      <h1>Hey, I'm Bhoomi Verma</h1>
+      <p>An aspiring software developer passionate about turning ideas into interactive experiences.</p>
+    </div>
+    <img src="bhoomi img.jpg" alt="Bhoomi Verma" />
+  </header>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-container">
+      <img src="bhoomi img.jpg" alt="Bhoomi Verma" />
+      <div class="about-info">
+        <p>I'm a passionate and driven web developer with a growing interest in full-stack development and data-driven solutions. Currently in my second year of B.Tech, I enjoy transforming ideas into user-focused digital products. With a strong foundation in HTML, CSS, JavaScript, and Python, I aim to build intuitive, responsive, and impactful web experiences while continuously expanding my skill set through real-world projects and collaborations.</p>
+        <a href="Bhoomi_verma_Resume_2025 (2).docx.pdf" target="_blank">View Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills-section">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2721/2721294.png" alt="Frontend Icon" />
+        <h3>Frontend</h3>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>ReactJs</li>
+          <li>Tailwind CSS</li>
+          <li>Bootstrap</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/6132/6132222.png" alt="Backend Icon" />
+        <h3>Backend</h3>
+        <ul>
+          <li>Node.js</li>
+          <li>Express.js</li>
+          <li>MongoDB</li>
+          <li>Firebase (Basic)</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2166/2166820.png" alt="Other Skills Icon" />
+        <h3>Others</h3>
+        <ul>
+          <li>Git & GitHub</li>
+          <li>Python</li>
+          <li>DSA in Java</li>
+          <li>Team Collaboration</li>
+          <li>Canva</li>
+          <li>Figma</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="skills-container">
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/10437/10437090.png" alt="Meme Quote Generator Icon" />
+        <h3>Meme Quote Generator</h3>
+        <ul>
+          <li>A fun web app that displays random viral meme quotes with a click. Built with HTML, CSS & JS for instant laughs and frontend practice.</li>
+          <a href="https://bhoomiverma23.github.io/Meme-Quote-Generator/" target="_blank">Live Demo</a><br>
+          <a href="https://github.com/Bhoomiverma23/Meme-Quote-Generator" target="_blank">Code</a>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/4436/4436481.png" alt="To-Do List Icon" />
+        <h3>To-Do List</h3>
+        <ul>
+          <li>A simple and interactive To-Do List app to add, delete, and manage daily tasks. Built using HTML, CSS, and JavaScript with local storage support.</li>
+          <a href="https://bhoomiverma23.github.io/TO-DO-List/" target="_blank">Live Demo</a><br>
+          <a href="https://github.com/Bhoomiverma23/TO-DO-List" target="_blank">Code</a>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/5860/5860629.png" alt="Personality Checker Icon" />
+        <h3>Personality Checker</h3>
+        <ul>
+          <li>🎮 Discover your inner Bollywood character! From Geet’s drama to Singham’s swag, this fun quiz matches you with your filmy twin. Lights, camera… personality!</li>
+          <a href="https://bhoomiverma23.github.io/personality-checker/" target="_blank">Live Demo</a><br>
+          <a href="https://github.com/Bhoomiverma23/personality-checker" target="_blank">Code</a>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <form action="https://formspree.io/f/xyzpkpqg" method="POST">
+      <p>Enter Your Name</p>
+      <input type="text" name="name" placeholder="Your Name" required>
+      <p>Enter Your Email</p>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <p>Your message</p>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+</body>
+</html>
